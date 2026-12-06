@@ -1,0 +1,21 @@
+<hibernate-configuration xmlns="http://www.hibernate.org/xsd/orm/cfg">
+    <session-factory>
+
+        <!-- PostgreSQL connection -->
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/postgres</property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password">0000</property>
+
+        <!-- Show generated SQL in console -->
+        <property name="hibernate.show_sql">true</property>
+<!--        <property name="hibernate.format_sql">true</property>-->
+
+        <!-- Learning setup: update mapped table schema -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Register Student entity -->
+        <mapping class="org.example.Student"/>
+        <mapping class="org.example.Alien"/>
+        <mapping class="org.example.Laptop"/>
+    </session-factory>
+</hibernate-configuration>
